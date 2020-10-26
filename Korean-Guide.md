@@ -35,6 +35,8 @@ content-type: application/json
 }
 ```
 
+**공공데이터 포털에서 사용할 api key를 반드시 변경해주세요. 기존 소스에 등록된 키는 언제든 만료될 수 있습니다.**
+
 ## 공휴일 조회 하기
 ### 국가 공휴일만 조회하기
 Holiday calendar를 이용해 조회 합니다.
